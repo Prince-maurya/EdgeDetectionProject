@@ -1,0 +1,5 @@
+// Top-level build file; this is a stub for scaffold.
+buildscript {
+    repositories { google(); mavenCentral() }
+    dependencies { classpath("com.android.tools.build:gradle:7.4.0") }
+}
